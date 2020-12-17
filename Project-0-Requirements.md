@@ -1,5 +1,5 @@
 # project 0: Store Application
-DUE: December 29th, 2020 
+DUE: December 31st, 2020 
 Arlington .NET 
 Instructor: Mark Moore
 
