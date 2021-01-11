@@ -39,7 +39,7 @@
 * rejects orders with unreasonably high product quantities 
 * (+5: some additional business rules, like special deals, bundles) 
 ### location 
-* has an inventory 
+* each location has an inventory unique to that location. 
 * inventory decreases when orders are accepted 
 * rejects orders that cannot be fulfilled with remaining inventory 
 * (+5: for a product, more than one inventory item decrements when ordering that product) 
