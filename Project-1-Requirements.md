@@ -23,6 +23,7 @@
 * Use the most restricted access possible. (i.e. don't use public fields, instead use protected fields (etc) or public properties with private fields)
 * define and use at least one interface
 * (+10: Deploy to publicly available Azure App Service website)
+* (+10: implement Authorization. DO NOT use the automatic authorization feature of Visual Studio.)
 ### core / domain / business logic 
 * class library 
 * contains all business logic 
