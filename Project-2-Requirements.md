@@ -1,7 +1,7 @@
 # Project 2 - Angular single-page application
 # Arlington .NET / Mark Moore
-Begin: January 14, 2021 
-DUE: January 29, 2021
+## Begin: January 14, 2021 
+## DUE: January 29, 2021
 
 ***
 
