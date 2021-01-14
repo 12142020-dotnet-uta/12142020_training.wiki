@@ -38,11 +38,11 @@
 * * Use a Kanban board to track user stories across team.
 * * Have Daily Team Standup meetings.
 
-## Design proposal Requirements:
+## Design proposal Requirements (in order):
 * Include names of all members of the team. Choose a team leader and note this here.
 * Create a detailed sales description for the project.
 * Describe a Minimum Viable Product (MVP).
-Describe the 3rd-party API that you want to use.
+* Describe the 3rd-party API that you want to use.
 * Create minimum 5 user stories.
 * Include at least 3 stretch goals.
 * Create a User Interaction Model.
