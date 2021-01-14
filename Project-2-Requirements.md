@@ -39,11 +39,15 @@
 * * Have Daily Team Standup meetings.
 
 ## Design proposal Requirements:
+* Include all members of the team.
 * Create a sales description for the project.
+* Include a link to your Kanban Board (or equivalent).
+* Include a link to the repo containing your application in the Batch Org.
+* Name your repo by the convention 'P2Group1'
 * Create minimum 5 user stories.
-* Choose a team leader.
+* Choose a team leader. Include this in the Proposal.
 * Describe a Minimum Viable Product (MVP).
 * Include at least 3 stretch goals.
-* The data model must be at least as complicated as p1. (e.g. how many tables, relationship complexity) 
+* The database model must be at least as complicated as p1. (e.g. how many tables, relationship complexity) 
 * Create a User Interaction Model.
 * This project must be at least as complex as project 1.
