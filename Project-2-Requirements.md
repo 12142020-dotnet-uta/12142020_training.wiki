@@ -1,49 +1,47 @@
 # Project 2 - Angular single-page application
 # Arlington .NET / Mark Moore
 ## Begin: January 14, 2021 
-## DUE: January 29, 2021
+## DUE: February 2, 2021
 
 ***
 
 ## ASP.NET Core REST service
-* client-side validation
-* error handling on requests to APIs
-* deployed to Azure App Service
-* follow standard HTTP uniform interface.
-* architecture with separation of concerns between domain/business logic, data access, and API.
-* Repository Pattern. Data access in separate Library Project within the same .sln.
-* deployed to Azure App Service
-* server-side validation
-* support filtering or pagination on at least one resource
-* logging
-* must make use of an external API
-* (+5)authentication and authorization with Auth0 or Okta
-* (+5)implement hypermedia, or, implement an API Description Language, e.g. using Swashbuckle
-* (optional: implement a custom filter, health check, or middleware, e.g. exception-handling middleware)
+* Have exception handling on requests to APIs
+* Deploy to Azure App Service.
+* Follow standard HTTP uniform interface.
+* Create an architecture with separation of concerns between domain/business logic, data access, and API endpoints.
+* Use the Repository Pattern. Maintain data access in a separate Library Project within the same .sln.
+* Have server-side validation.
+* Support filtering or pagination.
+* Utilize logging for exceptions and out-of-range values.
+* Must make use of an external API.
+* (+5) Implement authentication and authorization with Auth0 or Okta.
+* (+5) Implement hypermedia or an API Description Language, e.g. using Swashbuckle.
+* (+5) Implement custom filters or exception handlers, e.g. exception-handling.
 
 ## Entity Framework Core
-* Code or Model First approach
-* Azure DB
-* all DB/network access should be async
+* Use a Code or Model-First approach.
+* Leverage an Azure DB.
+* All DB/network access should be async.
 
 ## Azure Pipelines
-* CI pipelines
-* Builds on PR-to-Main Trigger.
-* * Unit tests
+* Use Azure Pipelines to implement CI/CD.
+* Builds the application on PR-to-Main Trigger.
+* Runs all unit tests.
 * * SonarCloud
-* * * Code coverage at least 50% for API, at least 50% for Angular app
-* * * Reliability/Security/Maintainability scored at least B
-* (optional: deploy in release definition or separate job instead of in build job, and use health checks)
+* * * Code coverage must be at least 60% for API, at least 50% for Angular app.
+* * * Reliability/Security/Maintainability must be scored at least a B.
 
-## Scrum processes
-* * Project board to track user stories across team.
-* * Daily Team Standup
+## Agile/Scrum processes
+* * Use a Kanban board to track user stories across team.
+* * Have Daily Team Standup meetings.
 
-## Design proposal includes:
-* Elect a team leader
-* MVP (minimum viable product)
-* potential stretch goals, extra features
-* the data model (how many tables, relationship complexity) must be at least as complicated as p1.
-* basic user interaction model
-* user stories (what inputs/interactions can the user make) 
-* must be at least as complex as project 1.
+## Design proposal Requirements:
+* Create a sales description for the project.
+* Create minimum 5 user stories.
+* Choose a team leader.
+* Describe a Minimum Viable Product (MVP).
+* Include at least 3 stretch goals.
+* The data model must be at least as complicated as p1. (e.g. how many tables, relationship complexity) 
+* Create a User Interaction Model.
+* This project must be at least as complex as project 1.
