@@ -21,7 +21,7 @@
 
 ## Entity Framework Core
 * Use a Code or Model-First approach.
-* Leverage an Azure DB.
+* Leverage a DB to manage application state. This can be an Azure Db, PostgreSql, or other.
 * All DB/network access should be async.
 
 ## Azure Pipelines
