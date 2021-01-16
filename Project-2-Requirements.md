@@ -5,6 +5,11 @@
 
 ***
 
+This project will have an Angular Front-End with a RESTful API Back-End, both of your teams creation. It will also make use of a 3rd-Party API to offer some specific additional functionality. 
+Your team will brainstorm a unique idea for a website that offers specific functionality and use the 3rd-Party API to enhance that website. Ideally, 80% of the functionality will be coded by you while <20% is implemented through the 3rd-Party API.
+You will need to create a project proposal and submit it to your trainer for approval. 
+
+***
 ## ASP.NET Core REST service
 * Have exception handling on requests to APIs
 * Deploy to Azure App Service.
