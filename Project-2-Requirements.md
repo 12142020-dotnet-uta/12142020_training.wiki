@@ -33,8 +33,8 @@ You will need to create a project proposal and submit it to your trainer for app
 * Use Azure Pipelines to implement CI/CD.
 * Builds the application on PR-to-Main Trigger.
 * Runs all unit tests.
-* * SonarCloud
-* * * Code coverage must be at least 60% for API, at least 50% for Angular app.
+  * SonarCloud
+  * Code coverage must be at least 60% for API, at least 50% for Angular app.
 * * * Reliability/Security/Maintainability must be scored at least a B.
 * * * (+5) Code Coverage on API >80% 
 * * * (+5) Code Coverage on Angular App >70% 
