@@ -40,8 +40,8 @@ You will need to create a project proposal and submit it to your trainer for app
     * (+5) Code Coverage on Angular App >70% 
 
 ## Agile/Scrum processes
-* * Use a Kanban board to track user stories across team.
-* * Have Daily Team Standup meetings.
+* Use a Kanban board to track user stories across team.
+* Have Daily Team Standup meetings.
 
 ## Design proposal Requirements (in order):
 * Include names of all members of the team. Choose a team leader and note this here.
