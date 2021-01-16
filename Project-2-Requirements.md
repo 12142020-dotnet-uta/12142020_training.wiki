@@ -35,9 +35,9 @@ You will need to create a project proposal and submit it to your trainer for app
 * Runs all unit tests.
   * SonarCloud
   * Code coverage must be at least 60% for API, at least 50% for Angular app.
-* * * Reliability/Security/Maintainability must be scored at least a B.
-* * * (+5) Code Coverage on API >80% 
-* * * (+5) Code Coverage on Angular App >70% 
+    * Reliability/Security/Maintainability must be scored at least a B.
+    * (+5) Code Coverage on API >80% 
+    * (+5) Code Coverage on Angular App >70% 
 
 ## Agile/Scrum processes
 * * Use a Kanban board to track user stories across team.
