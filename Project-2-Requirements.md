@@ -21,7 +21,7 @@ You will need to create a project proposal and submit it to your trainer for app
 * Support filtering or pagination.
 * Utilize logging for exceptions and out-of-range values.
 * Must make use of an external API.
-* (+5) Implement authentication and authorization with Auth0 or Okta.
+* (up to +5) Implement authentication and authorization with Auth0 or Okta. You may use the built in Identity Authorization template with VS for partial credit. 
 * (+5) Implement hypermedia or an API Description Language, e.g. using Swashbuckle.
 * (+5) Implement custom filters or exception handlers, e.g. exception-handling.
 
